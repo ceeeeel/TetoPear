@@ -746,7 +746,7 @@
                 <img src="textures/ikonka.png" alt="Иконка" class="ikonka" id="ikonka-img">
                 <div class="text-block">
                     <div class="game-title">TetoPear</div>
-                    <div class="game-version">Версия <span class="version-number" id="version-number">04.05</span></div>
+                    <div class="game-version">Версия <span class="version-number" id="version-number">04.06</span></div>
                 </div>
                 <button class="download-btn" id="download-btn">
                     <img src="textures/skachat.png" alt="Скачать" class="img-light">
@@ -784,6 +784,16 @@
             <div class="versions-title">Версии</div>
 
             <div class="version-box">
+                <div class="version-row">
+                    <span class="version-link-text" data-url="tetopear_04_06.apk">TetoPear 04.06 (32.4 МБ)</span>
+                    <span class="version-date">01.12.2026</span>
+                    <span class="about-version" data-popup="popup-v6">О версии
+                        <div class="version-popup" id="popup-v6">
+                            <div class="version-popup-title">[Новогоднее событие]</div>
+                            Тематическое обновление, +скины и адвент календарь
+                        </div>
+                    </span>
+                </div>
                 <div class="version-row">
                     <span class="version-link-text" data-url="tetopear_04_05.apk">TetoPear 04.05 (31.1 МБ)</span>
                     <span class="version-date">31.10.2026</span>
@@ -912,9 +922,9 @@
         }
     });
 
-    var currentDownloadUrl = 'tetopear_04_05.apk';
+    var currentDownloadUrl = 'tetopear_04_06.apk';
     var currentPopup = null;
-    var gameVersion = [4, 5];
+    var gameVersion = [4, 6];
 
     function updateVersionDisplay() {
         var parts = [];
@@ -940,7 +950,7 @@
     }
 
     document.getElementById('download-btn').addEventListener('click', function() {
-        currentDownloadUrl = 'tetopear_04_05.apk';
+        currentDownloadUrl = 'tetopear_04_06.apk';
         resetPopup();
         document.getElementById('download-overlay').classList.add('active');
     });
